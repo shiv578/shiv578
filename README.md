@@ -10,10 +10,7 @@
 
 <!-- =================  FULL  W IDT  H  FUTU RISTIC BANNER ============= ==== --> 
 
-<p align="center">  
-<img width="1672" height="941" alt="wallpaper" src="https://github.com/user-attachments/assets/b69afcfd-8013-4b7d-87b8-76c0a5d419bb" />
 
-</p>
 <h2 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=2500&color=58A6FF&center=true&vCenter=true&width=800&lines=Hey+there!+I'm+Shivam+👋;LeetCode:+simplecoder;Full+Stack+Developer;MERN+Stack+Enthusiast;Future+Software+Engineer" />
 </h2>
